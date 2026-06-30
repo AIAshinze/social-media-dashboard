@@ -1,0 +1,21 @@
+{
+  "name": "social-media-dashboard",
+  "version": "1.0.0",
+  "description": "a robust Social Media Dashboard using Node.js, Express, and MongoDB",
+  "license": "ISC",
+  "author": "AIAshinze",
+  "type": "commonjs",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js"
+  },
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "body-parser": "^1.20.2",
+    "express": "^5.1.0",
+    "express-session": "^1.18.1",
+    "jsonwebtoken": "^9.0.2",
+    "mongoose": "^8.5.0",
+    "winston": "^3.13.1"
+  }
+}
